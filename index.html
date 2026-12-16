@@ -3,67 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="АН «ГАРАНТ» — покупка, продажа, аренда и подбор недвижимости в Геническе и Херсонской области. Сопровождение сделок и проверка документов.">
-  <meta name="theme-color" content="#173b66">
+  <meta name="description" content="АН «ГАРАНТ» — покупка, продажа, аренда и подбор недвижимости в Геническе и Херсонской области. Проверка документов и сопровождение сделок.">
+  <meta name="theme-color" content="#0b3158">
   <title>АН «ГАРАНТ» — ваш надёжный партнёр в недвижимости</title>
+  <link rel="preload" as="image" href="assets/kherson-waterfront-poster.webp">
   <link rel="preload" as="image" href="assets/garant-logo-original.webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="slogan-bar" aria-label="Слоган агентства">
-    ГАРАНТ <span class="slogan-dash">—</span> ваш надёжный партнёр в недвижимости
-  </div>
+  <section class="video-strip" aria-label="Херсонская область — ваш дом и наши возможности">
+    <video class="video-strip__video" id="header-video" autoplay muted loop playsinline preload="metadata" poster="assets/kherson-waterfront-poster.webp" aria-hidden="true">
+      <source src="assets/kherson-waterfront-banner.mp4" type="video/mp4">
+    </video>
+    <div class="video-strip__shade"></div>
+    <div class="video-strip__content">
+      <div class="video-strip__headline">Херсонская область —<br>ваш дом и наши возможности</div>
+      <div class="video-strip__divider"></div>
+      <div class="video-strip__services">Покупка <i>•</i> Продажа <i>•</i> Аренда <i>•</i> Сопровождение сделок</div>
+    </div>
+    <div class="video-strip__controls">
+      <button class="video-toggle" type="button" aria-label="Приостановить видео" aria-pressed="false" id="video-toggle"><span class="pause-icon">Ⅱ</span><span class="play-icon">▶</span></button>
+      <span class="video-time" id="video-time">0:00 / 0:15</span>
+      <div class="video-progress" aria-hidden="true"><span id="video-progress-fill"></span></div>
+      <button class="music-toggle" type="button" id="music-toggle" aria-label="Включить фоновую музыку" aria-pressed="false" title="Включить фоновую музыку">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13M9 18c0 1.7-1.6 3-3.5 3S2 20.2 2 18.5 3.6 15.5 5.5 15.5 9 16.3 9 18Zm12-2c0 1.7-1.6 3-3.5 3S14 18.2 14 16.5s1.6-3 3.5-3 3.5.8 3.5 2.5Z"/></svg>
+        <span class="music-toggle__label">Музыка</span>
+      </button>
+      <span class="video-quality">HD</span>
+    </div>
+    <audio id="site-music" loop preload="none">
+      <source src="assets/site-music-aegean-velvet.mp3" type="audio/mpeg">
+    </audio>
+  </section>
+
+  <div class="trust-bar">ГАРАНТ <span>—</span> ваш надёжный партнёр в недвижимости</div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="АН ГАРАНТ — на главную">
-      <img class="brand-logo" src="assets/garant-logo-original.webp" alt="Официальный логотип агентства недвижимости ГАРАНТ">
+      <img class="brand__logo" src="assets/garant-logo-original.webp" alt="Официальный логотип АН ГАРАНТ">
+      <span class="brand__descriptor">АГЕНТСТВО<br>НЕДВИЖИМОСТИ</span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span></span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
-      <a href="#catalog">Каталог</a>
+      <a class="is-current" href="#catalog">Каталог</a>
       <a href="#services">Услуги</a>
       <a href="#team">Команда</a>
       <a href="#about">О компании</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <a class="header-phone" href="tel:+79902494952">+7 990 249-49-52</a>
+    <div class="header-contacts">
+      <a class="header-phone" href="tel:+79902494952"><span class="phone-symbol" aria-hidden="true">☎</span> +7 990 249-49-52</a>
+      <a class="social-link" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.3 4.2 18.1 19c-.2 1-0.8 1.2-1.6.7l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.5-.2L7 13.1l-4.4-1.4c-1-.3-1-1 .2-1.5L19.9 3.8c.8-.3 1.6.2 1.4.4Z"/></svg>
+      </a>
+      <a class="social-link social-link--max" href="https://max.ru/join/47VjxNElmuFto-i9qRDcFeihiqI53krYghAQDaXNMAU" target="_blank" rel="noopener" aria-label="MAX">M</a>
+    </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">ГЕНИЧЕСК · ХЕРСОНСКАЯ ОБЛАСТЬ</p>
+      <div class="hero__copy">
+        <p class="eyebrow">ГЕНИЧЕСК <span>•</span> ХЕРСОНСКАЯ ОБЛАСТЬ</p>
         <h1>Недвижимость —<br><em>с уверенностью в каждом шаге.</em></h1>
-        <p class="hero-lead">Помогаем покупать, продавать и арендовать недвижимость. Подбираем объекты под ваш запрос и сопровождаем сделку.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="tel:+79902494952">Обсудить задачу</a>
-          <a class="button button-outline" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener">Смотреть предложения</a>
+        <p class="hero__lead">Помогаем покупать, продавать и арендовать недвижимость. Подбираем объекты под ваш запрос и сопровождаем сделку.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="tel:+79902494952">Обсудить задачу <span aria-hidden="true">→</span></a>
+          <a class="button button--outline" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener">Смотреть предложения <span aria-hidden="true">→</span></a>
         </div>
-        <p class="hero-footnote">Офис агентства: Геническ, ул. Дружбы Народов, 72</p>
+        <p class="hero__address"><span aria-hidden="true">⌖</span> Офис агентства: Геническ, ул. Дружбы Народов, 72</p>
       </div>
-      <div class="hero-visual" aria-label="Направления работы агентства">
-        <div class="hero-visual-top">АН «ГАРАНТ»</div>
-        <div class="hero-visual-title">Найдём подходящий вариант.</div>
-        <div class="hero-visual-line"></div>
-        <div class="hero-visual-items">
-          <span>Покупка</span><span>Продажа</span><span>Аренда</span><span>Сопровождение</span>
+      <div class="hero-card" role="img" aria-label="Иллюстрация современного дома у моря">
+        <div class="hero-card__content">
+          <p>АН «ГАРАНТ»</p>
+          <h2>Найдём<br>подходящий<br>вариант.</h2>
+          <span class="hero-card__rule"></span>
+          <div class="hero-card__tags"><span>Покупка</span><span>Продажа</span><span>Аренда</span><span>Сопровождение</span></div>
+          <small>Ваш надёжный партнёр в недвижимости</small>
         </div>
-        <div class="hero-visual-caption">Ваш надёжный партнёр в недвижимости</div>
       </div>
     </section>
 
-    <section class="catalog-strip section-anchor" id="catalog">
-      <div>
-        <p class="eyebrow">АКТУАЛЬНЫЕ ПРЕДЛОЖЕНИЯ</p>
-        <h2>Подберём недвижимость<br><em>под ваши планы</em></h2>
-        <p>Актуальные объекты агентства публикуются в нашем Telegram-канале. Уточняйте наличие, стоимость и условия у специалиста перед принятием решения.</p>
+    <section class="catalog-row section-anchor" id="catalog">
+      <div class="catalog-row__heading">
+        <p class="eyebrow">ВЫБЕРИТЕ НАПРАВЛЕНИЕ</p>
+        <h2>Каталог<br>недвижимости</h2>
+        <span class="catalog-row__line"></span>
       </div>
-      <a class="button button-light" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener">Перейти в каталог <span aria-hidden="true">↗</span></a>
+      <div class="catalog-grid">
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Квартиры — смотреть предложения">
+          <img src="assets/catalog-apartments.webp" alt="Современный многоквартирный дом" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 41V12h32v29M4 41h40M16 19h5v5h-5zM27 19h5v5h-5zM16 29h5v5h-5zM27 29h5v5h-5zM21 41V36h6v5"/></svg>
+          <span class="catalog-card__title">КВАРТИРЫ</span>
+        </a>
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Дома и коттеджи — смотреть предложения">
+          <img src="assets/catalog-houses.webp" alt="Современный загородный дом" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m4 23 20-17 20 17M10 20v22h28V20M20 42V28h8v14M15 25h5M29 25h5"/></svg>
+          <span class="catalog-card__title">ДОМА И КОТТЕДЖИ</span>
+        </a>
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Земельные участки — смотреть предложения">
+          <img src="assets/catalog-land.webp" alt="Зелёный земельный участок у воды" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43s-15-14-15-25a15 15 0 1 1 30 0c0 11-15 25-15 25Z"/><circle cx="24" cy="18" r="5"/><path d="M5 43h38M14 37h20"/></svg>
+          <span class="catalog-card__title">ЗЕМЕЛЬНЫЕ<br>УЧАСТКИ</span>
+        </a>
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Коммерческая недвижимость — смотреть предложения">
+          <img src="assets/catalog-commercial.webp" alt="Современное офисное здание" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="32" rx="2"/><path d="M13 16h6v6h-6zM25 16h6v6h-6zM13 28h6v6h-6zM25 28h6v6h-6zM34 28h4v13h-4zM3 42h42"/></svg>
+          <span class="catalog-card__title">КОММЕРЧЕСКАЯ<br>НЕДВИЖИМОСТЬ</span>
+        </a>
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Аренда — смотреть предложения">
+          <img src="assets/catalog-rent.webp" alt="Ключи от квартиры на столе" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="17" r="9"/><path d="m23 23 19 19M33 33l-5 5M38 38l-4 4M14 17h6M17 14v6"/></svg>
+          <span class="catalog-card__title">АРЕНДА</span>
+        </a>
+        <a class="catalog-card" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener" aria-label="Объекты в Херсонской области — смотреть предложения">
+          <img src="assets/catalog-kherson.webp" alt="Вечерний пейзаж набережной Херсонской области" loading="lazy">
+          <span class="catalog-card__shade"></span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v38M24 15c-8-9-15-7-15-7 0 9 6 14 15 14M24 15c8-9 15-7 15-7 0 9-6 14-15 14M24 25c-8-8-15-6-15-6 0 8 6 13 15 13M24 25c8-8 15-6 15-6 0 8-6 13-15 13M14 43h20"/></svg>
+          <span class="catalog-card__title">ОБЪЕКТЫ В<br>ХЕРСОНСКОЙ ОБЛАСТИ</span>
+        </a>
+      </div>
+      <p class="catalog-disclaimer">Изображения категорий носят иллюстративный характер. Актуальные предложения уточняйте у специалиста.</p>
     </section>
 
-    <section class="section section-anchor" id="services">
+    <section class="services-section section-anchor" id="services">
       <div class="section-heading">
         <p class="eyebrow">ЧЕМ МЫ ПОМОГАЕМ</p>
         <h2>Решения для ваших<br><em>задач с недвижимостью</em></h2>
@@ -79,23 +148,23 @@
     </section>
 
     <section class="team-section section-anchor" id="team">
-      <div class="section-heading section-heading-light">
+      <div class="section-heading">
         <p class="eyebrow">ЛЮДИ, КОТОРЫЕ РАБОТАЮТ ДЛЯ ВАС</p>
         <h2>Команда <em>ГАРАНТ</em></h2>
         <p class="section-intro">Специалисты агентства помогут сориентироваться в вопросах недвижимости и подобрать решение под вашу задачу.</p>
       </div>
       <div class="team-grid">
-        <article class="team-card"><img src="assets/anatoliy-akimenko.webp" alt="Акименко Анатолий Сергеевич" loading="lazy"><div class="team-card-body"><h3>Акименко Анатолий Сергеевич</h3><p>Генеральный директор</p></div></article>
-        <article class="team-card"><img src="assets/dmitry-bogomolov.webp" alt="Богомолов Дмитрий Дмитриевич" loading="lazy"><div class="team-card-body"><h3>Богомолов Дмитрий Дмитриевич</h3><p>Руководитель отдела продаж</p></div></article>
-        <article class="team-card"><img src="assets/natalia-mitina.webp" alt="Митина Наталия Анатольевна" loading="lazy"><div class="team-card-body"><h3>Митина Наталия Анатольевна</h3><p>Специалист по недвижимости</p></div></article>
-        <article class="team-card"><img src="assets/alina-ushakova.webp" alt="Ушакова Алина Валентиновна" loading="lazy"><div class="team-card-body"><h3>Ушакова Алина Валентиновна</h3><p>Специалист по недвижимости</p></div></article>
-        <article class="team-card"><img src="assets/elena-erkhova.webp" alt="Ерхова Елена Николаевна" loading="lazy"><div class="team-card-body"><h3>Ерхова Елена Николаевна</h3><p>Специалист по недвижимости</p></div></article>
+        <article class="team-card"><img src="assets/anatoliy-akimenko.webp" alt="Акименко Анатолий Сергеевич" loading="lazy"><div class="team-card__body"><h3>Акименко Анатолий Сергеевич</h3><p>Генеральный директор</p></div></article>
+        <article class="team-card"><img src="assets/dmitry-bogomolov.webp" alt="Богомолов Дмитрий Дмитриевич" loading="lazy"><div class="team-card__body"><h3>Богомолов Дмитрий Дмитриевич</h3><p>Руководитель отдела продаж</p></div></article>
+        <article class="team-card"><img src="assets/natalia-mitina.webp" alt="Митина Наталия Анатольевна" loading="lazy"><div class="team-card__body"><h3>Митина Наталия Анатольевна</h3><p>Специалист по недвижимости</p></div></article>
+        <article class="team-card"><img src="assets/alina-ushakova.webp" alt="Ушакова Алина Валентиновна" loading="lazy"><div class="team-card__body"><h3>Ушакова Алина Валентиновна</h3><p>Специалист по недвижимости</p></div></article>
+        <article class="team-card"><img src="assets/elena-erkhova.webp" alt="Ерхова Елена Николаевна" loading="lazy"><div class="team-card__body"><h3>Ерхова Елена Николаевна</h3><p>Специалист по недвижимости</p></div></article>
       </div>
     </section>
 
     <section class="about-section section-anchor" id="about">
-      <img class="about-logo" src="assets/garant-logo-original.webp" alt="Официальный логотип агентства недвижимости ГАРАНТ" loading="lazy">
-      <div class="about-copy">
+      <img class="about-section__logo" src="assets/garant-logo-original.webp" alt="Официальный логотип агентства недвижимости ГАРАНТ" loading="lazy">
+      <div class="about-section__copy">
         <p class="eyebrow">АН «ГАРАНТ»</p>
         <h2>Ваш ориентир<br><em>в вопросах недвижимости</em></h2>
         <p>Работаем в Геническе и по Херсонской области. Помогаем разобраться в вариантах, оценить основные условия и организовать путь от первого обращения до сделки.</p>
@@ -104,7 +173,7 @@
     </section>
 
     <section class="contact-section section-anchor" id="contacts">
-      <div class="contact-heading">
+      <div class="contact-section__heading">
         <p class="eyebrow">МЫ НА СВЯЗИ</p>
         <h2>Обсудим вашу<br><em>задачу?</em></h2>
         <p>Свяжитесь с агентством удобным способом — расскажем о вариантах и ответим на вопросы.</p>
@@ -114,8 +183,8 @@
         <div class="contact-row"><span>АДРЕС ОФИСА</span><p>ул. Дружбы Народов, 72, Геническ</p></div>
         <div class="contact-row"><span>ГРАФИК РАБОТЫ</span><p>Пн–Сб, 09:00–18:00</p></div>
         <div class="contact-actions">
-          <a class="button button-primary" href="https://max.ru/join/47VjxNElmuFto-i9qRDcFeihiqI53krYghAQDaXNMAU" target="_blank" rel="noopener">Написать в MAX</a>
-          <a class="button button-outline" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener">Telegram</a>
+          <a class="button button--primary" href="https://max.ru/join/47VjxNElmuFto-i9qRDcFeihiqI53krYghAQDaXNMAU" target="_blank" rel="noopener">Написать в MAX</a>
+          <a class="button button--outline" href="https://t.me/nedvigkagenichesk" target="_blank" rel="noopener">Telegram</a>
         </div>
         <a class="map-link" href="https://yandex.ru/maps/org/garant/15464759764/?tab=features&ll=34.810364%2C46.173252&z=17" target="_blank" rel="noopener">Посмотреть на Яндекс Картах ↗</a>
       </div>
